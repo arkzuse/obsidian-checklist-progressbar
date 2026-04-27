@@ -1,0 +1,10 @@
+{
+	"id": "obsidian-checklist-progressbar",
+	"name": "Checklist Progressbar",
+	"version": "1.0.0",
+	"minAppVersion": "0.15.0",
+	"description": "Progress bar for checklist",
+	"author": "arkzuse",
+	"authorUrl": "https://github.com/arkzuse",
+	"isDesktopOnly": true
+}
